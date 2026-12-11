@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/FadedCloud-LLC/NovaRelics/main/docs/assets/icon.png" width="160" alt="NovaRelics icon">
+</p>
+
 # NovaRelics
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/APonder-Dev)
