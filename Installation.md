@@ -6,10 +6,10 @@
 |---|---|---|
 | 1.20 – 1.20.4 | Spigot or Paper | 17 |
 | 1.20.5 – 1.21.11 | Spigot or Paper | 21 |
-| 26.x (up to 26.3) | Spigot or Paper | 25 |
+| 26.x (up to 26.4) | Spigot or Paper | 25 |
 
-Every Paper release from 1.20 to 26.3 and Spigot 1.20.1, 1.20.6, 1.21.11 and 26.3 are tested on real
-servers by the harness in `testing/server-harness/` (25 of 25 pass). See
+Every Paper release from 1.20 to 26.4 and Spigot 1.20.1, 1.20.6, 1.21.11, 26.3 and 26.4 are tested on real
+servers by the harness in `testing/server-harness/` (27 of 27 pass). Paper 26.4 was tested on an alpha build, because Paper has no stable 26.4 build yet. See
 [REAL_SERVER_TEST_RESULTS.md](https://github.com/FadedCloud-LLC/NovaRelics/blob/main/docs/audit/REAL_SERVER_TEST_RESULTS.md).
 
 All plugin integrations are optional; see [[Integrations]].

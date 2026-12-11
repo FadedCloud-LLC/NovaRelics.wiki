@@ -2,7 +2,7 @@
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/APonder-Dev)
 
-NovaRelics is a custom relic and survival item framework for **Spigot and Paper 1.20 – 26.3**. You build
+NovaRelics is a custom relic and survival item framework for **Spigot and Paper 1.20 – 26.4**. You build
 relics, charms, consumables and magical equipment in YAML: pick an item, give it triggers, and attach
 abilities, auras, cooldowns and recipes. No Java required.
 
