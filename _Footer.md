@@ -1,0 +1,1 @@
+[Repository](https://github.com/FadedCloud-LLC/NovaRelics) · [Releases](https://github.com/FadedCloud-LLC/NovaRelics/releases) · [Issues](https://github.com/FadedCloud-LLC/NovaRelics/issues) · [❤ Sponsor](https://github.com/sponsors/APonder-Dev) · MIT License
