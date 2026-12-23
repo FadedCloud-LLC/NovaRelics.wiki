@@ -16,7 +16,7 @@ All plugin integrations are optional; see [[Integrations]].
 
 ## Installing
 
-1. Download `NovaRelics-1.1.0.jar` from the [latest release](https://github.com/FadedCloud-LLC/NovaRelics/releases/latest).
+1. Download `NovaRelics-1.1.1.jar` from the [latest release](https://github.com/FadedCloud-LLC/NovaRelics/releases/latest).
 2. Put it in `plugins/`.
 3. Restart the server (don't use `/reload`).
 
